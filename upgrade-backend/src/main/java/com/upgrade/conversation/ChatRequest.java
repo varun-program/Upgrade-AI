@@ -1,6 +1,4 @@
 package com.upgrade.conversation;
 
-public class ChatRequest {
-    
-    
+public record ChatRequest(String message) {
 }

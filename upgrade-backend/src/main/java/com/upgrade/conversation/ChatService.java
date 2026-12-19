@@ -14,11 +14,11 @@ public class ChatService {
         String text = message.trim();
 
         if (text.equalsIgnoreCase("hello")) {
-            return "Hello. UPGRADE is online. How can I assist you?";
+            return "Hello. AURA is online. How can I assist you?";
         }
 
         if (text.toLowerCase().contains("your name")) {
-            return "I am UPGRADE, your personal AI companion.";
+            return "I am AURA, your personal AI companion.";
         }
 
         return "I understand. Tell me a little more, and we can work through it together.";
